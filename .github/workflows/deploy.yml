@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   repository_dispatch:
     types: [enterprise-brief-published]
-  # Poll the Enterprise RSS feed so new briefs appear automatically even when
+  # Poll the Enterprise RSS feed and refresh after publication, even when
   # cross-repository dispatch credentials are not configured.
   schedule:
     - cron: '*/15 * * * *'
