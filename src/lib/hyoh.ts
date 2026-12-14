@@ -1,6 +1,6 @@
 /**
  * Hike Your Own Hike (HYOH), pulled from Substack at build time.
- * Feed: https://hyoh.substack.com/feed. Refreshed by the same daily rebuild as the Briefs.
+ * Feed: https://hyoh.substack.com/feed. Refreshed by the same rebuild as The Enterprise Weekly.
  * If the feed can't be reached, src/data/hyoh-fallback.json is used instead.
  */
 import fallback from '../data/hyoh-fallback.json';

@@ -131,15 +131,15 @@ const ticks = Array.from({ length: 72 }, (_, i) => i);
   {briefs.length > 0 && <section class="section" id="briefs" aria-labelledby="briefs-title" style="padding-top:0">
     <div class="wrap">
       <header class="section-head reveal">
-        <div><p class="eyebrow">Enterprise Briefs</p><h2 id="briefs-title">Briefs</h2></div>
-        <a class="text-link" href={BRIEFS_HOME} target="_blank" rel="noopener">View all <span aria-hidden="true">↗</span></a>
+        <div><p class="eyebrow">The Enterprise Weekly</p><h2 id="briefs-title">Latest issues</h2></div>
+        <a class="text-link" href={BRIEFS_HOME} target="_blank" rel="noopener">View all issues <span aria-hidden="true">↗</span></a>
       </header>
       <ol class="note-list reveal">
         {briefs.map((brief) => <li>
           <a href={brief.link} target="_blank" rel="noopener">
             <span class="star" aria-hidden="true">✦</span>
             <strong>{brief.title}</strong>
-            <span class="excerpt">{[brief.number && `Brief ${brief.number}`, brief.categories.at(-1)].filter(Boolean).join(' · ')}{brief.description && `. ${brief.description}`}</span>
+            <span class="excerpt">{[brief.number && `Issue ${brief.number}`, brief.categories.at(-1)].filter(Boolean).join(' · ')}{brief.description && `. ${brief.description}`}</span>
             <time datetime={brief.date.toISOString()}>{fmt.format(brief.date)}</time>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" /></svg>
           </a>
