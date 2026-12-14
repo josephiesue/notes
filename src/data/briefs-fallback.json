@@ -1,26 +1,64 @@
 {
-  "_note": "Used only if the live feed (https://entr.cc/enterprise/briefs/rss.xml) can't be reached at build time. Snapshot taken 2026-11-20.",
+  "_note": "Enterprise Weekly RSS fallback, through published issue 005. Use only if https://entr.cc/enterprise/weekly/rss.xml is unavailable.",
   "items": [
     {
+      "title": "Eighth-grade math scores held steady while performance gaps widened",
+      "link": "https://entr.cc/enterprise/weekly/005-eighth-grade-math/",
+      "date": "2026-12-07T00:00:00.000Z",
+      "description": "The national average did not change significantly between 2022 and 2024. Lower- and higher-performing students moved in different directions.",
+      "categories": [
+        "Math",
+        "NAEP",
+        "Education",
+        "Independent Judgment"
+      ]
+    },
+    {
+      "title": "About one-third of 2013 business establishments lasted ten years",
+      "link": "https://entr.cc/enterprise/weekly/004-business-survival/",
+      "date": "2026-11-30T00:00:00.000Z",
+      "description": "The Bureau of Labor Statistics followed one group of private-sector establishments for a decade. Survival varied by industry, and an establishment is not always an entire company.",
+      "categories": [
+        "Startups",
+        "Small business",
+        "BLS",
+        "Independent Judgment"
+      ]
+    },
+    {
+      "title": "GAO flagged 38 high-risk areas across the federal government",
+      "link": "https://entr.cc/enterprise/weekly/003-federal-high-risk/",
+      "date": "2026-11-23T00:00:00.000Z",
+      "description": "The Government Accountability Office’s 2025 list added federal disaster assistance. The list is a map of persistent management challenges, not a count of fraud cases.",
+      "categories": [
+        "GAO",
+        "Oversight",
+        "Federal government",
+        "Civic Knowledge"
+      ]
+    },
+    {
       "title": "Fourth-grade reading scores fell two points between 2022 and 2024",
-      "link": "https://entr.cc/enterprise/briefs/002-fourth-grade-reading/",
+      "link": "https://entr.cc/enterprise/weekly/002-fourth-grade-reading/",
       "date": "2026-11-19T00:00:00.000Z",
       "description": "The national average declined on the Nation’s Report Card. The results also show why an average alone cannot describe every student’s experience.",
       "categories": [
         "Reading",
         "NAEP",
-        "Education"
+        "Education",
+        "Civic Awareness"
       ]
     },
     {
       "title": "22.9% of workers are in jobs requiring a license or certification",
-      "link": "https://entr.cc/enterprise/briefs/001-credentials-at-work/",
+      "link": "https://entr.cc/enterprise/weekly/001-credentials-at-work/",
       "date": "2026-11-13T00:00:00.000Z",
       "description": "A national estimate shows how job requirements vary across occupations. It also leaves a key question open: which requirements come from government licensing rules?",
       "categories": [
         "Occupational licensing",
         "Credentials",
-        "BLS"
+        "BLS",
+        "Civic Knowledge"
       ]
     }
   ]

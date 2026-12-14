@@ -1,13 +1,8 @@
-/**
- * Enterprise Briefs, pulled from entr.cc at build time.
- * Feed: https://entr.cc/enterprise/briefs/rss.xml
- * The site rebuilds daily (see .github/workflows/deploy.yml), so new briefs appear within a day.
- * If the feed can't be reached, a saved snapshot (src/data/briefs-fallback.json) is used instead.
- */
+/** Enterprise Weekly is refreshed on publication and on the scheduled RSS poll. */
 import fallback from '../data/briefs-fallback.json';
 
-export const BRIEFS_FEED = 'https://entr.cc/enterprise/briefs/rss.xml';
-export const BRIEFS_HOME = 'https://entr.cc/enterprise/briefs/';
+export const BRIEFS_HOME = 'https://entr.cc/enterprise/weekly/';
+export const BRIEFS_FEED = BRIEFS_HOME + 'rss.xml';
 
 export interface Brief { title: string; link: string; date: Date; description: string; categories: string[]; number?: string; }
 
@@ -22,9 +17,9 @@ const decode = (s: string) => s
 const tag = (xml: string, name: string) => { const m = xml.match(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`)); return m ? decode(m[1].trim()) : ''; };
 const tags = (xml: string, name: string) => [...xml.matchAll(new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, 'g'))].map((m) => decode(m[1].trim()));
 
-// Brief number from the URL slug, e.g. /briefs/002-fourth-grade-reading/ -> "002"
-const numberOf = (link: string) => link.match(/\/briefs\/(\d{3})-/)?.[1];
-// Sample/demo briefs stay off this site
+// Retain leading zeros in issue numbers.
+const numberOf = (link: string) => link.match(/\/weekly\/(\d{3})-/)?.[1];
+// Exclude sample issues.
 const isSample = (b: Brief) => /sample/i.test(b.link) || /^sample\b/i.test(b.title);
 
 export function parseFeed(xml: string, linkPrefix: string): Brief[] {
@@ -44,7 +39,7 @@ export function getBriefs(limit = 4): Promise<Brief[]> {
       if (!items.length) throw new Error('feed had no items');
       return items;
     } catch (error) {
-      console.warn(`[briefs] live feed unavailable (${(error as Error).message}); using saved snapshot`);
+      console.warn(`[Enterprise Weekly] live feed unavailable (${(error as Error).message}); using saved snapshot`);
       return fallback.items.map((b) => ({ ...b, date: new Date(b.date), number: numberOf(b.link) }));
     }
   })();
