@@ -1,6 +1,39 @@
 {
-  "_note": "Fallback for https://entr.cc/enterprise/weekly/rss.xml, captured 2026-12-14. Sample issues are excluded.",
+  "_note": "Fallback for https://entr.cc/enterprise/weekly/rss.xml, captured 2026-12-28. Sample issues are excluded.",
   "items": [
+    {
+      "title": "Eight of 11 federal systems lacked complete modernization plans",
+      "link": "https://entr.cc/enterprise/weekly/008-modernization-plans/",
+      "date": "2026-12-28T00:00:00.000Z",
+      "description": "An agency can set a launch date and still leave a question unanswered. What happens to the old service once its replacement opens to the public?",
+      "categories": [
+        "Legacy IT",
+        "Modernization",
+        "GAO"
+      ]
+    },
+    {
+      "title": "U.S. research and development spending reached an estimated $993 billion",
+      "link": "https://entr.cc/enterprise/weekly/007-us-research-spending/",
+      "date": "2026-12-21T00:00:00.000Z",
+      "description": "The national total includes work done by businesses, universities and government labs. To understand a claim about public spending, start by finding out who paid for the work.",
+      "categories": [
+        "Research and development",
+        "NCSES",
+        "Industry"
+      ]
+    },
+    {
+      "title": "22% of U.S. eighth graders reached NAEP Proficient or higher in civics in 2022",
+      "link": "https://entr.cc/enterprise/weekly/006-civics-proficiency/",
+      "date": "2026-12-14T00:00:00.000Z",
+      "description": "A principal needs a lunchtime rule that works for students and teachers. A released civics question shows what it takes to explain a fair decision.",
+      "categories": [
+        "Civics",
+        "NAEP",
+        "Education"
+      ]
+    },
     {
       "title": "Eighth-grade math scores held steady while performance gaps widened",
       "link": "https://entr.cc/enterprise/weekly/005-eighth-grade-math/",
